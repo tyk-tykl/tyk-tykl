@@ -4,7 +4,7 @@
 
 ### Junior Project Manager
 
-*Turning ideas into structured projects.*
+*From ideas to well-organized digital products.*
 
 [LinkedIn](www.linkedin.com/in/yana-troshina-a315a6420) •
 [Email](mailto:yab11644@gmail.com)
@@ -86,6 +86,18 @@ My responsibilities included:
 - Database Design
 - Business Analysis
 - Team Collaboration
+
+---
+
+## 💡 Current Focus
+
+✔ Building my Project Management portfolio
+
+✔ Improving Business Analysis skills
+
+✔ Exploring AI-powered product development
+
+✔ Open to Junior PM opportunities
 
 ---
 
